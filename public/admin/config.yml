@@ -3,7 +3,7 @@ backend:
   branch: main
 
 media_folder: "public/images/uploads"
-public_folder: "/blog-ia/images/uploads"
+public_folder: "/images/uploads"
 
 locale: "pt"
 
@@ -19,6 +19,6 @@ collections:
       - { label: "Data", name: "date", widget: "datetime", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
       - { label: "Categoria", name: "categoria", widget: "string" }
       - { label: "Tags", name: "tags", widget: "list", required: false }
-      - { label: "Imagem", name: "image", widget: "string", required: false, default: "/blog-ia/images/og-default.svg" }
+      - { label: "Imagem", name: "image", widget: "string", required: false, default: "/images/og-default.svg" }
       - { label: "Autor", name: "author", widget: "string", default: "Douglas Web" }
       - { label: "Conteúdo", name: "body", widget: "markdown" }
