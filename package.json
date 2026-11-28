@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node -e \"require('fs').mkdirSync('dist-root/blog-ia',{recursive:true}); require('fs').cpSync('dist','dist-root/blog-ia',{recursive:true});\"",
     "preview": "astro preview",
     "astro": "astro"
   },
