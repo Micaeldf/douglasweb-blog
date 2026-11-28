@@ -90,5 +90,17 @@ const fullImage = image.startsWith('http') ? image : new URL(image, site).href;
       document.getElementById('cookie-reject')?.addEventListener('click', () => { localStorage.setItem('blog-ia-cookie-consent', 'rejected'); banner?.classList.add('hidden'); });
       document.querySelectorAll('[data-cookie-settings]').forEach((btn) => btn.addEventListener('click', () => banner?.classList.remove('hidden')));
     </script>
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", function (user) {
+          if (!user) {
+            window.netlifyIdentity.on("login", function () {
+              document.location.href = "/blog-ia/admin/";
+            });
+          }
+        });
+      }
+    </script>
   </body>
 </html>
